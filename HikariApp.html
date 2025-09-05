@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ひかりアプリ</title>
+  <style>
+    body {
+      font-family: "Hiragino Sans", sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg, #f0f8ff, #e6f2ff);
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #333;
+    }
+    button {
+      padding: 14px 28px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      background: #0078d7;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #005a9e;
+    }
+    #message {
+      margin-top: 25px;
+      font-size: 24px;
+      font-weight: bold;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <h1>簡単Webアプリ</h1>
+  <button onclick="showMessage()">ひかり</button>
+  <div id="message"></div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").textContent = "10月11日";
+    }
+  </script>
+</body>
+</html>
